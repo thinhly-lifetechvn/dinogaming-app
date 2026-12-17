@@ -5,5 +5,5 @@ This repository hosts the published builds of the DinoGaming client app. See the
 <!-- These two lines are bumped on each release so the new tag points at a fresh
      commit and sorts to the top of the Releases / Tags list (GitHub orders by
      the tagged commit's date). -->
-Last staging build: 20261216-0945 @ 2026-12-16 09:50:47
+Last staging build: 20261217-1524 @ 2026-12-17 15:27:54
 Last production build: v2.19.0 @ 2026-12-16 11:25:11
